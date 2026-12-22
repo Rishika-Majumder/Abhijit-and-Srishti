@@ -63,7 +63,7 @@ export default function EnvelopeGate({ visible, opened, onOpenSeal, onEnter }) {
         </div>
 
         <p className={`envelope-hint ${opened ? 'fade-out' : ''}`}>
-          Tap on the seal to open invitation
+          Taaaaap on the seal to open invitation
         </p>
       </div>
     </div>
