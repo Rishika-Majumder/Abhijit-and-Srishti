@@ -1732,7 +1732,25 @@ button {
   }
 }
 
+@media (max-width: 719px) {
+  .couple-cards-grid .reveal-on-scroll.fade-left,
+  .couple-cards-grid .reveal-on-scroll.fade-right {
+    transform: translateY(28px);
+  }
+
+  .couple-cards-grid .reveal-on-scroll.fade-left.appear,
+  .couple-cards-grid .reveal-on-scroll.fade-right.appear {
+    transform: translateY(0);
+  }
+}
+
 @media (max-width: 600px) {
+  .profile-portrait {
+    width: min(100%, clamp(130px, 42vw, 280px));
+    height: auto;
+    aspect-ratio: 3 / 4;
+  }
+
   .env-letter-inner {
     padding: 8px 12px;
   }
