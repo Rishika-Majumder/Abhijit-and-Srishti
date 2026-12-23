@@ -43,7 +43,7 @@ export default function FooterSection() {
             </a>
             <span className="footer-contact-divider" aria-hidden="true">|</span>
             <a href="tel:+919667604850" className="footer-contact">
-              <span>+91 96676 04850</span>
+              <span>+91 89103 03245</span>
             </a>
           </div>
 
