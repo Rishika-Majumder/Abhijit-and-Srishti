@@ -1298,6 +1298,9 @@ button {
 .theme-turmeric .function-card-details {
   background: linear-gradient(165deg, #b57405 0%, #875402 100%);
 }
+.theme-turmeric .function-card-art img {
+  object-position: center 30%;
+}
 .theme-turmeric .event-pill {
   background: rgba(255, 249, 224, 0.22);
   color: #fff9e6;
