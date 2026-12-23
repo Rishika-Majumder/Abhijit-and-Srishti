@@ -27,8 +27,32 @@ export default function FooterSection() {
         </div>
 
         <p className="footer-copyright">
-          Made with love by <strong>Rishika</strong> for <strong>Abhijit </strong> &amp; <strong>Srishti</strong> &bull; 
+          Made with love by <strong>Rishika</strong> for <strong>Abhijit &amp; Srishti</strong>
         </p>
+
+        <div className="footer-designer-details">
+          <h2 className="footer-love-title">Loved this invitation?</h2>
+          <p className="footer-message">
+            Let's create something beautiful for your special day.
+          </p>
+
+          <div className="footer-contact-row">
+            <a href="tel:+919851003871" className="footer-contact">
+              <i className="fa-solid fa-phone" aria-hidden="true" />
+              <span>+91 98510 03871</span>
+            </a>
+            <span className="footer-contact-divider" aria-hidden="true">|</span>
+            <a href="tel:+919667604850" className="footer-contact">
+              <span>+91 96676 04850</span>
+            </a>
+          </div>
+
+          <a href="mailto:rishika27majumder@gmail.com" className="footer-email">
+            <i className="fa-regular fa-envelope" aria-hidden="true" />
+            <span>rishika27majumder@gmail.com</span>
+          </a>
+        </div>
+
       </div>
     </footer>
   );
