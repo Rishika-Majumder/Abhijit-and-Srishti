@@ -1249,11 +1249,11 @@ button {
 }
 
 .theme-marigold .function-card-art img {
-  object-position: center 32%;
+  object-position: center 70%;
 }
 
 .theme-wine .function-card-art img {
-  object-position: center 35%;
+  object-position: center 40%;
 }
 
 .function-card:hover .function-card-art img {
@@ -1382,6 +1382,7 @@ button {
   font-weight: 500;
   color: #fffaf0;
   line-height: 1.45;
+  white-space: pre-line;
 }
 
 .event-desc {

@@ -7,7 +7,6 @@ function CeremonyCard({ event }) {
         <img src={event.image} alt={event.imageAlt} loading="lazy" />
       </div>
       <div className="function-card-details">
-        <span className="event-pill hindi-text">{event.hindiBadge}</span>
         <h4 className="event-title">{event.title}</h4>
         <p className="event-tagline">{event.tagline}</p>
 
@@ -47,7 +46,6 @@ export default function CelebrationsTimeline() {
     <section id="celebrations" className="timeline-section section-padding">
       <div className="container">
         <div className="section-header reveal-on-scroll">
-          <p className="section-kicker">THREE DAYS OF JOY &amp; TRADITION</p>
           <h2 className="section-title">Wedding Celebrations</h2>
           <div className="section-subtitle-divider" aria-hidden="true">
             <span className="divider-line" />
@@ -59,7 +57,6 @@ export default function CelebrationsTimeline() {
         {weddingData.days.map((day) => (
           <div className="day-group" key={day.id}>
             <div className="day-banner reveal-on-scroll">
-              <span className={`day-pill ${day.pillClass}`}>{day.pill}</span>
               <h3 className="day-heading">{day.heading}</h3>
               <p className="day-sub">{day.sub}</p>
             </div>

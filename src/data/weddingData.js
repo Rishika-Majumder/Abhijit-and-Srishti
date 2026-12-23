@@ -50,38 +50,22 @@ export const weddingData = {
       pillClass: '',
       heading: 'Friday, 22nd January 2027',
       sub: 'Sacred Prayers & Family Gathering',
-      singleCard: false,
+      singleCard: true,
       events: [
         {
           id: 'sundarkand',
           theme: 'theme-olive-deep',
-          image: '/assets/Sundarkand-with-Namaste-Groom.png',
+          image: '/assets/Sundarkand-with-Namaste-Groom.jpeg',
           imageAlt:
-            'Sacred scripture altar with brass diyas, marigold garlands, and morning sunlight for Shri Sundarkand Path',
+            'Sacred scripture altar and traditional lunch setting for Shri Sundarkand Path and Lunch',
           hindiBadge: 'श्री सुन्दरकाण्ड पाठ',
-          title: 'Shri Sundarkand Path',
-          tagline: 'Invoking divine blessings for the joyous journey ahead',
+          title: 'Shri Sundarkand Path & Lunch',
+          tagline: 'Divine blessings followed by a warm traditional feast',
           date: 'Friday, 22nd January 2027',
-          time: '10:00 AM',
+          time: '10:00 AM onwards',
           venue: 'Green Valley Apartments (Society Clubhouse), Dhakoli, Zirakpur',
           description:
-            'Join us for an auspicious morning of sacred chants, devotion, and heartfelt prayers to bless the couple as the festivities begin.',
-          mapQuery: 'Green+Valley+Apartments+Dhakoli+Zirakpur+Punjab',
-        },
-        {
-          id: 'lunch',
-          theme: 'theme-olive-leaf',
-          image: '/assets/Illustrated-Lunch-Wedding-Card.png',
-          imageAlt:
-            'Traditional Indian brass thali feast on banana leaves surrounded by marigolds and clay diyas',
-          hindiBadge: 'प्रीति भोज',
-          title: 'Lunch',
-          tagline: 'Warm hospitality & traditional delicacies',
-          date: 'Friday, 22nd January 2027',
-          time: '1:00 PM',
-          venue: 'Green Valley Apartments (Society Clubhouse), Dhakoli, Zirakpur',
-          description:
-            'Following the Sundarkand Path, please stay and relish a lovingly prepared afternoon feast surrounded by family, laughter, and warmth.',
+            'Join us for an auspicious morning of sacred chants and heartfelt prayers, followed by a lovingly prepared traditional lunch surrounded by family, laughter, and warmth.',
           mapQuery: 'Green+Valley+Apartments+Dhakoli+Zirakpur+Punjab',
         },
       ],
@@ -97,7 +81,7 @@ export const weddingData = {
         {
           id: 'sangeet',
           theme: 'theme-marigold',
-          image: '/assets/Joyful-Groom-Dancing-at-Sangeet.png',
+          image: '/assets/Joyful-Groom-Dancing-at-Sangeet.jpeg',
           imageAlt:
             'Festive courtyard illuminated with fairy lights, dholak drums, marigold drapes, and chandeliers for Sangeet night',
           hindiBadge: 'संगीत संध्या',
@@ -123,7 +107,7 @@ export const weddingData = {
         {
           id: 'haldi',
           theme: 'theme-turmeric',
-          image: '/assets/Golden-Haldi-Hath-Celebration.png',
+          image: '/assets/Golden-Haldi-Hath-Celebration.jpeg',
           imageAlt:
             'Brass urli bowl filled with golden turmeric paste and floating marigold blossoms under sunny saffron drapes',
           hindiBadge: 'हल्दी-हाथ एवं मंगलस्नान',
@@ -137,38 +121,22 @@ export const weddingData = {
           mapQuery: 'Hotel+Le+Mirage+Old+Ambala+Road+Dhakoli+Zirakpur',
         },
         {
-          id: 'ghurchadhi',
-          theme: 'theme-rani',
-          image: '/assets/Ghurchadhi-Groom-and-White-Mare-at-Twilight.png',
+          id: 'ghurchadhi-reception',
+          theme: 'theme-wine',
+          image: '/assets/Maroon-and-Gold-Wedding-Reception.jpeg',
           imageAlt:
-            'Decorated white wedding horse with rani pink and gold saddle under evening lanterns for the Ghurchadhi procession',
+            'Ghurchadhi procession followed by an opulent candlelit wedding reception',
           hindiBadge: 'घुड़चढ़ी',
-          title: 'Ghurchadhi',
-          tagline: 'The royal procession echoing with dhol & cheer',
+          title: 'Ghurchadhi & Reception Dinner',
+          tagline: 'A royal procession followed by an enchanting evening',
           date: 'Sunday, 24th January 2027',
-          time: '6:00 PM',
-          venue: 'Hotel Le Mirage, Old Ambala Road, Dhakoli, Zirakpur (Pb)',
+          time: 'Ghurchadhi: 6:00 PM\nReception & Dinner: 8:00 PM onwards',
+          venue: 'Ghurchadhi: Hotel Le Mirage, Old Ambala Road, Dhakoli, Zirakpur (Pb)\nReception & Dinner: Sekhon Banquet, Zirakpur-Kalka Highway',
           description:
-            'Gather around with dhol beats, festive turbans, and blessings as Abhijit sets off in grand traditional splendor toward the wedding celebration. Let the streets echo with laughter, music, and joyous footsteps as we celebrate the beginning of his beautiful forever.',
-          mapQuery: 'Hotel+Le+Mirage+Old+Ambala+Road+Dhakoli+Zirakpur',
+            'Gather around with dhol beats, festive turbans, and blessings as Abhijit sets off in grand traditional splendor at 6:00 PM from Hotel Le Mirage. Then join us at 8:00 PM onwards at Sekhon Banquet to bless the newlyweds and share a grand celebratory dinner.',
+          mapQuery: 'Sekhon+Banquet+Zirakpur+Kalka+Highway',
         },
       ],
-      finaleEvent: {
-        id: 'reception',
-        theme: 'theme-wine',
-        image: '/assets/Maroon-and-Gold-Wedding-Reception.png',
-        imageAlt:
-          'Opulent candlelit Indian banquet courtyard with chandeliers, rani pink bougainvillea arches, and marigold accents',
-        hindiBadge: 'स्वागत एवं प्रीति भोज',
-        title: 'Reception & Dinner',
-        tagline: 'An enchanting evening celebrating the newlyweds',
-        date: 'Sunday, 24th January 2027',
-        time: '8:00 PM Onwards',
-        venue: 'Sekhon Banquet, Zirakpur-Kalka Highway',
-        description:
-          'Please grace the evening with your presence to bless the happy couple and share a grand celebratory dinner together.',
-        mapQuery: 'Sekhon+Banquet+Zirakpur+Kalka+Highway',
-      },
     },
   ],
   venues: [
