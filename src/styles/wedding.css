@@ -1592,12 +1592,7 @@ button {
 }
 
 .footer-gold-border {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 5px;
-  background: linear-gradient(90deg, var(--olive), var(--turmeric), var(--marigold), var(--turmeric), var(--olive));
+  display: none;
 }
 
 .footer-blessing-sanskrit {
@@ -1681,19 +1676,30 @@ button {
 
 .footer-designer-details {
   margin: 0 0 24px;
+  padding: 26px 22px 28px;
+  background: var(--cream-deep);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(72, 0, 25, 0.12);
+}
+
+.footer-sparkle {
+  display: block;
+  margin: 0 auto 10px;
+  color: #c69a3a;
+  font-size: 1.1rem;
 }
 
 .footer-love-title {
-  margin: 10px 0 12px;
+  margin: 0 0 12px;
   font-family: var(--font-serif);
   font-size: 1.2rem;
-  color: #fff;
+  color: #8f1745;
 }
 
 .footer-message {
   margin: 0 0 12px;
   font-size: 1.08rem;
-  color: rgba(255, 210, 216, 0.9);
+  color: #6d5a5f;
 }
 
 .footer-contact-row,
@@ -1713,25 +1719,37 @@ button {
 .footer-email {
   align-items: center;
   gap: 8px;
-  color: #fff;
+  color: #8f1745;
   font-size: 0.95rem;
   text-decoration: none;
 }
 
 .footer-contact {
   display: inline-flex;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  background: #9e1748;
+  color: var(--cream-light);
 }
 
 .footer-email {
   display: inline-flex;
+  width: fit-content;
+  margin: 0 auto;
 }
 
 .footer-contact-divider {
-  color: rgba(255, 255, 255, 0.9);
+  color: #8f1745;
+  display: none;
+}
+
+.footer-email i,
+.footer-contact i {
+  color: currentColor;
 }
 
 .footer-copyright {
-  margin: 0;
+  margin: 0 0 10px;
   font-size: 0.76rem;
   color: rgba(255, 240, 224, 0.76);
   letter-spacing: 0.06em;

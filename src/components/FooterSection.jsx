@@ -31,6 +31,7 @@ export default function FooterSection() {
         </p>
 
         <div className="footer-designer-details">
+          
           <h2 className="footer-love-title">Loved this invitation?</h2>
           <p className="footer-message">
             Let's create something beautiful for your special day.
@@ -38,11 +39,11 @@ export default function FooterSection() {
 
           <div className="footer-contact-row">
             <a href="tel:+919851003871" className="footer-contact">
-              <i className="fa-solid fa-phone" aria-hidden="true" />
+              
               <span>+91 98510 03871</span>
             </a>
             <span className="footer-contact-divider" aria-hidden="true">|</span>
-            <a href="tel:+919667604850" className="footer-contact">
+            <a href="tel:+918910303245" className="footer-contact">
               <span>+91 89103 03245</span>
             </a>
           </div>
