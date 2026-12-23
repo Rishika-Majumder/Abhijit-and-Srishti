@@ -51,7 +51,7 @@ const MusicToggle = forwardRef(function MusicToggle(_props, ref) {
 
     const now = ctx.currentTime;
     master.gain.cancelScheduledValues(now);
-    master.gain.setTargetAtTime(0.45, now, 0.8);
+    master.gain.setTargetAtTime(0.25, now, 0.8);
 
     if (!chimeTimerRef.current) {
       chimeTimerRef.current = setInterval(() => {
@@ -64,7 +64,7 @@ const MusicToggle = forwardRef(function MusicToggle(_props, ref) {
         osc.frequency.value = note;
         const t = c.currentTime;
         g.gain.setValueAtTime(0.0001, t);
-        g.gain.exponentialRampToValueAtTime(0.045, t + 0.08);
+        g.gain.exponentialRampToValueAtTime(0.025, t + 0.08);
         g.gain.exponentialRampToValueAtTime(0.0001, t + 2.6);
         osc.connect(g);
         g.connect(masterGainRef.current);
@@ -119,6 +119,10 @@ const MusicToggle = forwardRef(function MusicToggle(_props, ref) {
   useImperativeHandle(ref, () => ({ tryStart }));
 
   useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.volume = 0.18;
+    }
+
     return () => {
       stopSynth();
       if (audioCtxRef.current) {
