@@ -65,7 +65,7 @@ export const weddingData = {
           time: '10:00 AM onwards',
           venue: 'Green Valley Apartments (Society Clubhouse), Dhakoli, Zirakpur',
           description:
-            'Join us for an auspicious morning of sacred chants and heartfelt prayers, followed by a lovingly prepared traditional lunch surrounded by family, laughter, and warmth.',
+            'Join us for an auspicious morning of sacred chants and heartfelt prayers, followed by lunch surrounded by family, laughter, and warmth.',
           mapQuery: 'Green+Valley+Apartments+Dhakoli+Zirakpur+Punjab',
         },
       ],
@@ -147,7 +147,7 @@ export const weddingData = {
       name: 'Green Valley Apartments',
       shortAddr: 'Society Clubhouse, Dhakoli, Zirakpur',
       fullAddr: 'Society Clubhouse, Dhakoli, Zirakpur, Punjab',
-      eventsLabel: 'Day 1 • Shri Sundarkand Path & Lunch',
+      eventsLabel: 'Shri Sundarkand Path & Lunch',
       query: 'Green+Valley+Apartments+Dhakoli+Zirakpur+Punjab',
     },
     {
@@ -157,7 +157,7 @@ export const weddingData = {
       name: 'Hotel Swan',
       shortAddr: 'Old Ambala Road, Dhakoli, Zirakpur',
       fullAddr: 'Old Ambala Road, Dhakoli, Zirakpur',
-      eventsLabel: 'Day 2 • Sangeet',
+      eventsLabel: 'Sangeet',
       query: 'Hotel+Swan+Old+Ambala+Road+Dhakoli+Zirakpur',
     },
     {
@@ -167,7 +167,7 @@ export const weddingData = {
       name: 'Hotel Le Mirage',
       shortAddr: 'Old Ambala Road, Dhakoli, Zirakpur (Pb)',
       fullAddr: 'Old Ambala Road, Dhakoli, Zirakpur (Pb)',
-      eventsLabel: 'Day 3 • Haldi-Hath & Mangalsnan, Ghurchadhi',
+      eventsLabel: 'Haldi-Hath & Mangalsnan, Ghurchadhi',
       query: 'Hotel+Le+Mirage+Old+Ambala+Road+Dhakoli+Zirakpur',
     },
     {
@@ -177,7 +177,7 @@ export const weddingData = {
       name: 'Sekhon Banquet',
       shortAddr: 'Zirakpur-Kalka Highway',
       fullAddr: 'Zirakpur-Kalka Highway, Zirakpur, Punjab',
-      eventsLabel: 'Day 3 • Reception & Dinner',
+      eventsLabel: 'Reception & Dinner',
       query: 'Sekhon+Banquet+Zirakpur+Kalka+Highway',
     },
   ],
