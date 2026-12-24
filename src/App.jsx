@@ -4,7 +4,7 @@ import PetalsCanvas from './components/PetalsCanvas';
 import ScrollProgress from './components/ScrollProgress';
 import MusicToggle from './components/MusicToggle';
 import HeroSection from './components/HeroSection';
-import CoupleSection from './components/CoupleSection';
+
 import CelebrationsTimeline from './components/CelebrationsTimeline';
 import VenueGuide from './components/VenueGuide';
 import FooterSection from './components/FooterSection';
@@ -100,7 +100,7 @@ export default function App() {
           onConfettiBurst={handleConfettiBurst}
           isInvitationOpen={!envelopeVisible}
         />
-        <CoupleSection />
+        
         <CelebrationsTimeline />
         <VenueGuide />
         <FooterSection />
