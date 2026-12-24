@@ -91,7 +91,7 @@ export const weddingData = {
           time: '7:00 PM Onwards',
           venue: 'Hotel Swan, Old Ambala Road, Dhakoli, Zirakpur',
           description:
-            'Put on your dancing shoes and join us under twinkling lights for unforgettable performances, rhythmic beats, and cheerful celebration.',
+            'Put on your dancing shoes and join us under twinkling lights for rhythmic beats, and cheerful celebration.',
           mapQuery: 'Hotel+Swan+Old+Ambala+Road+Dhakoli+Zirakpur',
         },
       ],
@@ -133,7 +133,7 @@ export const weddingData = {
           time: '6:00 PM',
           venue: 'Hotel Le Mirage, Old Ambala Road, Dhakoli, Zirakpur (Pb)',
           description:
-            'Gather around with dhol beats, festive turbans, and blessings as Abhijit sets off in grand traditional splendor toward the wedding celebration. Let the streets echo with laughter, music, and joyous footsteps as we celebrate the beginning of his beautiful forever.',
+            'Gather around with dhol beats and blessings as Abhijit sets off in grand traditional splendor toward the wedding celebration. Let the streets echo with laughter, music, and joyous footsteps as we celebrate the beginning of his beautiful forever.',
           mapQuery: 'Hotel+Le+Mirage+Old+Ambala+Road+Dhakoli+Zirakpur',
         },
       ],
@@ -150,7 +150,7 @@ export const weddingData = {
         time: '8:00 PM Onwards',
         venue: 'Sekhon Banquet, Zirakpur-Kalka Highway',
         description:
-          'Please grace the evening with your presence to bless the happy couple and share a grand celebratory dinner together.',
+          'Please grace the evening with your presence to bless the happy couple and share a celebratory dinner together.',
         mapQuery: 'Sekhon+Banquet+Zirakpur+Kalka+Highway',
       },
     },
