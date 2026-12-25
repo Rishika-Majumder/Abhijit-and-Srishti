@@ -27,7 +27,7 @@ export default function FooterSection() {
         </div>
 
         <p className="footer-copyright">
-          Made with love by <strong>Rishika</strong> for <strong>Abhijit &amp; Srishti</strong>
+          Made with love by <strong>Titli</strong> for <strong>Abhijit &amp; Srishti</strong>
         </p>
 
         <div className="footer-designer-details">
